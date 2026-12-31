@@ -1,0 +1,6 @@
+aws_region       = "eu-central-1"
+environment      = "dev"
+project_name     = "devops-week01"
+instance_type    = "t3.micro"
+allowed_ssh_cidr = "" # e.g. "203.0.113.10/32"
+bucket_name      = "change-me-unique-bucket-name"
